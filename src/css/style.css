@@ -277,6 +277,11 @@ section { padding: 5rem 0; }
 .gallery-item:hover img { transform: scale(1.06); }
 .gallery-item .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: .9rem 1rem; background: linear-gradient(0deg, rgba(6,19,37,.88), transparent); color: var(--white); font-size: .82rem; font-weight: 600; }
 
+.premises-section { display: none; }
+.premises-photo { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/3; position: relative; margin-top: 2rem; }
+.premises-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 36%; display: block; }
+@media (max-width: 920px) { .premises-section { display: block; } }
+
 /* stat row, inline inside the CTA band */
 .stat-band-inline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 0 auto 2.4rem; max-width: 50rem; padding-bottom: 2.2rem; border-bottom: 1px solid rgba(255,255,255,.18); }
 @media (max-width: 760px) { .stat-band-inline { grid-template-columns: 1fr 1fr; } }
